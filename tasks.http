@@ -1,0 +1,27 @@
+GET http://localhost:3000/tasks
+
+###
+
+POST http://localhost:3000/tasks
+Content-Type: application/json
+
+{
+    "title": "서버구축하기",
+    "description": "express를 활용하여 서버 띄우기"
+}
+
+###
+
+GET http://localhost:3000/tasks/1
+
+###
+
+PATCH http://localhost:3000/tasks/1
+Content-Type: application/json
+
+{
+  "title": "수정 데이터"
+}
+
+###
+DELETE http://localhost:3000/tasks/1
